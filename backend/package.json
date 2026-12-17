@@ -7,12 +7,12 @@
   },
   "dependencies": {
     "express": "^5.2.1",
-    "express-rate-limit": "^8.7.4",
-    "firebase-admin": "^14.5.1",
-    "mongodb": "^7.9.0",
-    "music-metadata": "^12.6.0",
-    "nodemailer": "^10.6.0",
-    "stripe": "23.2.0"
+    "express-rate-limit": "^8.7.6",
+    "firebase-admin": "^14.6.0",
+    "mongodb": "^7.10.0",
+    "music-metadata": "^13.5.1",
+    "nodemailer": "^10.6.7",
+    "stripe": "23.3.0"
   },
   "devDependencies": {
     "@apidevtools/swagger-parser": "^13.1.0"
